@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conecta con técnicos certificados para el mantenimiento de tu hogar.">
+    <title>HomeFix | Servicios para el Hogar</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar" aria-label="Menú principal">
+        <div class="logo">
+            <img src="logo.png" alt="HomeFix Logo" class="logo-img">
+        </div>
+        
+        <div class="menu-toggle" id="mobile-menu" aria-label="Abrir menú">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <div class="nav-links" id="nav-links">
+            <a href="#servicios" data-i18n="nav_services">Servicios</a>
+            <a href="#planes" data-i18n="nav_pricing">Planes</a>
+            
+            <button id="lang-toggle" class="btn-lang" aria-label="Cambiar idioma">
+                <i class="fa-solid fa-globe" aria-hidden="true"></i> <span id="current-lang">ES</span>
+            </button>
+
+            <a href="#" class="btn-nav" data-i18n="nav_app">Descargar App</a>
+        </div>
+    </nav>
+
+    <header class="hero-section">
+        <div class="hero-content fade-up">
+            <h1 data-i18n="hero_title">El futuro del mantenimiento<br>en tu hogar</h1>
+            <p data-i18n="hero_subtitle">Conecta con gasfiteros, electricistas y técnicos certificados en segundos. Gestión inteligente para profesionales.</p>
+            <div class="hero-btns">
+                <button class="btn btn-primary" data-i18n="btn_search">Buscar Técnico</button>
+                <button class="btn btn-outline" data-i18n="btn_demo">Ver Demo</button>
+            </div>
+        </div>
+
+        <div class="hero-visual fade-up delay-1">
+            <div class="benefits-container">
+                <div class="benefit-card">
+                    <div class="ben-icon-box">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <div class="ben-text">
+                        <h4 data-i18n="ben_1_title">100% Verificados</h4>
+                        <p data-i18n="ben_1_desc">Técnicos certificados con antecedentes revisados.</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="ben-icon-box">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <div class="ben-text">
+                        <h4 data-i18n="ben_2_title">Respuesta Rápida</h4>
+                        <p data-i18n="ben_2_desc">Ayuda en minutos, olvídate de esperar días.</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="ben-icon-box">
+                        <i class="fa-regular fa-credit-card"></i>
+                    </div>
+                    <div class="ben-text">
+                        <h4 data-i18n="ben_3_title">Pagos Seguros</h4>
+                        <p data-i18n="ben_3_desc">Transacciones protegidas sin costos ocultos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="dark-services" id="servicios">
+        <div class="container fade-up">
+            <div class="section-header">
+                <h2 id="services-title" data-i18n="services_title">Servicios Integrados</h2>
+                <p data-i18n="services_subtitle">Todo lo que necesitas en una sola plataforma.</p>
+            </div>
+            
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="card-icon">💧</div>
+                    <h3 data-i18n="serv_1_title">Gasfitería</h3>
+                    <p data-i18n="serv_1_desc">Detección de fugas y reparaciones.</p>
+                </article>
+                <article class="service-card">
+                    <div class="card-icon">🔌</div>
+                    <h3 data-i18n="serv_2_title">Electricidad</h3>
+                    <p data-i18n="serv_2_desc">Instalaciones certificadas.</p>
+                </article>
+                <article class="service-card">
+                    <div class="card-icon">🧹</div>
+                    <h3 data-i18n="serv_3_title">Limpieza</h3>
+                    <p data-i18n="serv_3_desc">Servicio doméstico completo.</p>
+                </article>
+                <article class="service-card">
+                    <div class="card-icon">🔐</div>
+                    <h3 data-i18n="serv_4_title">Seguridad</h3>
+                    <p data-i18n="serv_4_desc">Cámaras y cerrajería.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing-section" id="planes">
+        <h2 id="pricing-title" class="fade-up" data-i18n="pricing_title">Planes para Técnicos</h2>
+        <div class="pricing-container">
+            <article class="pricing-card fade-up delay-1">
+                <h3 data-i18n="plan_1_name">Starter</h3>
+                <div class="price" data-i18n="plan_1_price">Gratis</div>
+                <ul>
+                    <li data-i18n="plan_1_feat1">✔ 5 Solicitudes/mes</li>
+                    <li data-i18n="plan_1_feat2">✔ Perfil Básico</li>
+                </ul>
+                <button class="btn btn-outline full-width" data-i18n="btn_start">Empezar</button>
+            </article>
+            <article class="pricing-card highlighted fade-up delay-2">
+                <h3 data-i18n="plan_2_name">Profesional</h3>
+                <div class="price">$29<span data-i18n="per_month">/mes</span></div>
+                <ul>
+                    <li data-i18n="plan_2_feat1">✔ Solicitudes Ilimitadas</li>
+                    <li data-i18n="plan_2_feat2">✔ Posicionamiento Top</li>
+                    <li data-i18n="plan_2_feat3">✔ Soporte Prioritario</li>
+                </ul>
+                <button class="btn btn-primary full-width" data-i18n="btn_upgrade">Mejorar Plan</button>
+            </article>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <div class="logo">
+                    <img src="logo.png" alt="Logo Footer" class="logo-img footer-logo-filter">
+                </div>
+                <p data-i18n="footer_mission">Nuestra misión es hacer que el mantenimiento del hogar sea rápido, seguro y confiable.</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_company">Compañía</h4>
+                <a href="#" data-i18n="link_about">Sobre Nosotros</a>
+                <a href="#" data-i18n="link_careers">Carreras</a>
+                <a href="#" data-i18n="link_press">Prensa</a>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_legal">Legal</h4>
+                <a href="#" data-i18n="link_terms">Términos</a>
+                <a href="#" data-i18n="link_privacy">Privacidad</a>
+                <a href="#" data-i18n="link_cookies">Cookies</a>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_follow">Síguenos</h4>
+                <div class="social-links">
+                    <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer_copy">&copy; 2025 HomeFix. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
